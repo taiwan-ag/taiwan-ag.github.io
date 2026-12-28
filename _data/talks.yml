@@ -441,7 +441,7 @@
   seminar_url: "https://www.math.ntu.edu.tw/en/speech_series/series/51"
   url: "https://www.math.ntu.edu.tw/en/node/4591"
 
-- title: "To be announced"
+- title: "The Harris Viehmann Conjecture and Vanishing Theorems for Eisenstein Functors"
   speaker: "Linus Hamann"
   category: talk
   institution: "Institute of Mathematics, Academia Sinica"
@@ -450,6 +450,7 @@
   location: "Taipei"
   seminar: "Algebraic Geometry Seminar"
   seminar_url: "https://www.preschema.com/seminars/ag/"
+  url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16241"
 
 - title: "Syzygies and singularities of the secant varieties of an algebraic curve"
   speaker: "Lawrence Ein"
@@ -460,18 +461,20 @@
   location: "Taipei"
   seminar: "NCTS Seminar in Algebraic Geometry"
   seminar_url: "https://ncts.ntu.edu.tw/news/Events/seminars/6501?event_type=series"
+  url: "https://ncts.ntu.edu.tw/news/Events/seminars/17388"
 
 - title: "Another n! theorem"
   speaker: "Vladimir Dotsenko"
   category: talk
   institution: "Institute of Mathematics, Academia Sinica"
   institution_abbreviated: "AS"
-  start: 2026-12-02
+  start: 2026-11-30
   location: "Taipei"
   seminar: "Algebraic Geometry Seminar"
   seminar_url: "https://www.preschema.com/seminars/ag/"
+  url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16233"
 
-- title: "To be announced"
+- title: "Canonical Extensions of Ruled Surfaces over Elliptic Curves"
   speaker: "Francesco Denisi"
   category: talk
   institution: "National Center for Theoretical Sciences"
@@ -480,8 +483,9 @@
   location: "Taipei"
   seminar: "NCTS Seminar in Algebraic Geometry"
   seminar_url: "https://ncts.ntu.edu.tw/news/Events/seminars/6501?event_type=series"
+  url: "https://ncts.ntu.edu.tw/news/Events/seminars/17397"
 
-- title: "To be announced"
+- title: "Tensors, Complexity, and Border Subrank"
   speaker: "Chai-Yu Chang"
   category: talk
   institution: "National Center for Theoretical Sciences"
@@ -490,24 +494,27 @@
   location: "Taipei"
   seminar: "NCTS Seminar in Algebraic Geometry"
   seminar_url: "https://ncts.ntu.edu.tw/news/Events/seminars/6501?event_type=series"
+  url: "https://ncts.ntu.edu.tw/news/Events/seminars/17403"
 
-- title: "Title to be announced"
+- title: "Enumerative geometry of abstract moduli"
   speaker: "Andrés Ibáñez Núñez"
   category: talk
-  institution: "Academia Sinica"
+  institution: "Institute of Mathematics, Academia Sinica"
   institution_abbreviated: "AS"
-  start: 2026-12-16
+  start: 2026-12-15
   location: "Taipei"
   seminar: "Algebraic Geometry Seminar"
   seminar_url: "https://www.preschema.com/seminars/ag/"
+  url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16277"
 
-- title: "Title to be announced"
+- title: "Unstable operations on algebraic $K$-theory of derived schemes"
   speaker: "Hung-Chun Yu"
   category: talk
-  institution: "Academia Sinica"
+  institution: "Institute of Mathematics, Academia Sinica"
   institution_abbreviated: "AS"
   start: 2026-12-23
   location: "Taipei"
   seminar: "Algebraic Geometry Seminar"
   seminar_url: "https://www.preschema.com/seminars/ag/"
+  url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16284"
 
