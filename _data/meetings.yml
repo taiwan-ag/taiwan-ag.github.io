@@ -81,6 +81,14 @@
   location: "Kaohsiung"
   url: "https://ncts.ntu.edu.tw/news/Events/conferences/6608"
 
+- title: "2026 Taipei Conference in Representation Theory VIII"
+  category: meeting
+  institution: "Institute of Mathematics, Academia Sinica"
+  start: 2026-12-18
+  end: 2026-12-22
+  location: "Taipei"
+  url: "https://www.math.sinica.edu.tw/tcrt8"
+
 - title: "12th POSTECH PMI NCTS Joint Workshop on Number Theory"
   category: meeting
   institution: "National Center for Theoretical Sciences"
