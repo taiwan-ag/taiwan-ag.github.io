@@ -89,3 +89,17 @@
   location: "Taipei"
   url: "https://ncts.ntu.edu.tw/news/Events/conferences/5926"
 
+- title: "2027 TMS Annual Meeting — Algebraic Geometry"
+  category: meeting
+  institution: "National Taiwan University"
+  start: 2027-01-18
+  end: 2027-01-19
+  location: "Taipei"
+  url: "https://sites.google.com/math.ntu.edu.tw/2027-tms-annual-meeting/program-abstracts/program"
+
+- title: "Workshop on Geometry of Special Varieties"
+  category: meeting
+  institution: "Laboratory of Birational Geometry"
+  start: 2027-02-25
+  end: 2027-02-26
+  url: "https://sites.google.com/view/laboratoryofbirationalgeometry"
