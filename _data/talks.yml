@@ -452,6 +452,48 @@
   seminar_url: "https://www.preschema.com/seminars/ag/"
   url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16241"
 
+- title: "Shimura Varieties and Categorical Langlands"
+  speaker: "Linus Hamann"
+  category: talk
+  institution: "Institute of Mathematics, Academia Sinica"
+  institution_abbreviated: "AS"
+  start: 2026-11-26
+  location: "Taipei"
+  seminar: "Special Colloquium"
+  url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16240"
+
+- title: "Lagrangian Realization for 2 Dimensional Tropical Lagrangian Multi Sections"
+  speaker: "Kui-Yo Chen"
+  category: talk
+  institution: "National Center for Theoretical Sciences"
+  institution_abbreviated: "NCTS"
+  start: 2026-11-26
+  location: "Tainan"
+  seminar: "NCTS Differential Geometry Seminar"
+  seminar_url: "https://ncts.ntu.edu.tw/news/Events/seminars/6445?event_type=series"
+  url: "https://ncts.ntu.edu.tw/news/Events/seminars/17393"
+
+- title: "Coisotropic A-branes with non-algebraic mirrors: an example on $(\\mathbb{C}^{\\times})^2$"
+  speaker: "Hang-Zhi Chin"
+  category: talk
+  institution: "National Center for Theoretical Sciences"
+  institution_abbreviated: "NCTS"
+  start: 2026-11-26
+  location: "Tainan"
+  seminar: "Student Seminar"
+  seminar_url: "https://ncts.ntu.edu.tw/news/Events/seminars/6517?event_type=series"
+  url: "https://ncts.ntu.edu.tw/news/Events/seminars/17394"
+
+- title: "Quadrilateral Elliptic Curves"
+  speaker: "Flora Poon"
+  category: talk
+  institution: "National Cheng Kung University"
+  institution_abbreviated: "NCKU"
+  start: 2026-11-26
+  location: "Tainan"
+  seminar: "Colloquium"
+  url: "https://math.ncku.edu.tw/p/406-1221-308673,r3765.php?Lang=zh-tw"
+
 - title: "Syzygies and singularities of the secant varieties of an algebraic curve"
   speaker: "Lawrence Ein"
   category: talk
@@ -473,6 +515,26 @@
   seminar: "Algebraic Geometry Seminar"
   seminar_url: "https://www.preschema.com/seminars/ag/"
   url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16233"
+
+- title: "On Automorphism Groups of Generic Supersingular Polarized Abelian Varieties"
+  speaker: "Chia-Fu Yu"
+  category: talk
+  institution: "National Center for Theoretical Sciences"
+  institution_abbreviated: "NCTS"
+  start: 2026-12-01
+  location: "Taipei"
+  seminar: "NCTS Seminar on Arithmetic Geometry and Representation Theory"
+  seminar_url: "https://ncts.ntu.edu.tw/news/Events/seminars/6440?event_type=series"
+  url: "https://ncts.ntu.edu.tw/news/Events/seminars/17398"
+
+- title: "On the geometry of Kodaira surface"
+  speaker: "Sai-Kee Yeung"
+  category: talk
+  institution: "Institute of Mathematics, Academia Sinica"
+  institution_abbreviated: "AS"
+  start: 2026-12-02
+  location: "Taipei"
+  url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16229"
 
 - title: "Canonical Extensions of Ruled Surfaces over Elliptic Curves"
   speaker: "Francesco Denisi"
@@ -496,6 +558,28 @@
   seminar_url: "https://ncts.ntu.edu.tw/news/Events/seminars/6501?event_type=series"
   url: "https://ncts.ntu.edu.tw/news/Events/seminars/17403"
 
+- title: "Complex geometric and number theoretic aspects of algebraic hyperbolicity"
+  speaker: "Andy Biy-Kuang Day"
+  category: talk
+  institution: "Institute of Mathematics, Academia Sinica"
+  institution_abbreviated: "AS"
+  start: 2026-12-11
+  location: "Taipei"
+  seminar: "Number Theory Seminar"
+  seminar_url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/pages/28?year=&online=4"
+  url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16261"
+
+- title: "A Local Analogue of Kottwitz's Point Counting Formula I"
+  speaker: "Yihang Zhu"
+  category: talk
+  institution: "National Center for Theoretical Sciences"
+  institution_abbreviated: "NCTS"
+  start: 2026-12-14
+  location: "Taipei"
+  seminar: "NCTS Seminar on Arithmetic Geometry and Representation Theory"
+  seminar_url: "https://ncts.ntu.edu.tw/news/Events/seminars/6440?event_type=series"
+  url: "https://ncts.ntu.edu.tw/news/Events/seminars/17404"
+
 - title: "Enumerative geometry of abstract moduli"
   speaker: "Andrés Ibáñez Núñez"
   category: talk
@@ -507,6 +591,50 @@
   seminar_url: "https://www.preschema.com/seminars/ag/"
   url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16277"
 
+- title: "Microlocal perverse schobers"
+  speaker: "Yuji Okitani"
+  category: talk
+  institution: "Institute of Mathematics, Academia Sinica"
+  institution_abbreviated: "AS"
+  start: 2026-12-16
+  location: "Taipei"
+  seminar: "Algebraic Geometry Seminar"
+  seminar_url: "https://www.preschema.com/seminars/ag/"
+  url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16260"
+
+- title: "Strata in reductive groups"
+  speaker: "George Lusztig"
+  category: talk
+  institution: "Institute of Mathematics, Academia Sinica"
+  institution_abbreviated: "AS"
+  start: 2026-12-16
+  location: "Taipei"
+  seminar: "Colloquium"
+  seminar_url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/pages/28?online=1"
+  url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16262"
+
+- title: "A Local Analogue of Kottwitz's Point Counting Formula II"
+  speaker: "Yihang Zhu"
+  category: talk
+  institution: "National Center for Theoretical Sciences"
+  institution_abbreviated: "NCTS"
+  start: 2026-12-17
+  location: "Taipei"
+  seminar: "NCTS Seminar on Arithmetic Geometry and Representation Theory"
+  seminar_url: "https://ncts.ntu.edu.tw/news/Events/seminars/6440?event_type=series"
+  url: "https://ncts.ntu.edu.tw/news/Events/seminars/17405"
+
+- title: "Derived Arc Spaces"
+  speaker: "Roi Docampo Álvarez"
+  category: talk
+  institution: "National Center for Theoretical Sciences"
+  institution_abbreviated: "NCTS"
+  start: 2026-12-18
+  location: "Taipei"
+  seminar: "NCTS Seminar in Algebraic Geometry"
+  seminar_url: "https://ncts.ntu.edu.tw/news/Events/seminars/6501?event_type=series"
+  url: "https://ncts.ntu.edu.tw/news/Events/seminars/17408"
+
 - title: "Unstable operations on algebraic $K$-theory of derived schemes"
   speaker: "Hung-Chun Yu"
   category: talk
@@ -517,4 +645,115 @@
   seminar: "Algebraic Geometry Seminar"
   seminar_url: "https://www.preschema.com/seminars/ag/"
   url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16284"
+
+- title: "Homotopy Theory of 4-dimensional Toric Orbifolds"
+  speaker: "Tseleung So"
+  category: talk
+  institution: "National Cheng Kung University"
+  institution_abbreviated: "NCKU"
+  start: 2026-12-24
+  location: "Tainan"
+  seminar: "Colloquium"
+  url: "https://math.ncku.edu.tw/p/406-1221-310477,r3750.php?Lang=en"
+
+- title: "RC-positivity of complex surfaces"
+  speaker: "Kuang-Ru Wu"
+  category: talk
+  institution: "National Yang Ming Chiao Tung University"
+  institution_abbreviated: "NYCU"
+  start: 2026-12-27
+  location: "Hsinchu"
+
+- title: "On Euler Chow classes of some moduli spaces of zero dimensional objects"
+  speaker: "Barbara Fantechi"
+  category: talk
+  institution: "Institute of Mathematics, Academia Sinica"
+  institution_abbreviated: "AS"
+  start: 2026-12-28
+  location: "Taipei"
+  seminar: "Algebraic Geometry Seminar"
+  seminar_url: "https://www.preschema.com/seminars/ag/"
+  url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16314"
+
+- title: "Spectral Action in Betti Metaplectic Langlands"
+  speaker: "JiWoong Park"
+  category: talk
+  institution: "Institute of Mathematics, Academia Sinica"
+  institution_abbreviated: "AS"
+  start: 2026-12-29
+  location: "Taipei"
+  seminar: "Algebraic Geometry Seminar"
+  seminar_url: "https://www.preschema.com/seminars/ag/"
+  url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16315"
+
+- title: "Codimension of Brill-Noether Loci on Abelian Surfaces"
+  speaker: "Jesse Chien"
+  category: talk
+  institution: "National Cheng Kung University"
+  institution_abbreviated: "NCKU"
+  start: 2026-12-29
+  location: "Tainan"
+  seminar: "Geometry Seminar"
+  url: "https://math.ncku.edu.tw/p/406-1221-310628,r3750.php?Lang=en"
+
+- title: "Bridgeland Stability Conditions and Verdier Localizations"
+  speaker: "Tzu-Yang Chou"
+  category: talk
+  institution: "National Cheng Kung University"
+  institution_abbreviated: "NCKU"
+  start: 2026-12-29
+  location: "Tainan"
+  seminar: "Geometry Seminar"
+  url: "https://math.ncku.edu.tw/p/406-1221-310630,r3750.php?Lang=en"
+
+- title: "Elliptic Gromov-Witten invariants of instanton moduli"
+  speaker: "Hsian-Hua Tseng"
+  category: talk
+  institution: "Institute of Mathematics, Academia Sinica"
+  institution_abbreviated: "AS"
+  start: 2026-12-30
+  location: "Taipei"
+  seminar: "Algebraic Geometry Seminar"
+  seminar_url: "https://www.preschema.com/seminars/ag/"
+  url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16274"
+
+- title: "Interplay Amongst Extremal Rays, Positivity and Diophantine Approximation"
+  speaker: "Nathan Grieve"
+  category: talk
+  institution: "National Cheng Kung University"
+  institution_abbreviated: "NCKU"
+  start: 2026-12-31
+  location: "Tainan"
+  seminar: "Colloquium"
+  url: "https://math.ncku.edu.tw/p/406-1221-310161,r3750.php?Lang=en"
+
+- title: "To be announced"
+  speaker: "Jacob Erlikhman"
+  category: talk
+  institution: "Institute of Mathematics, Academia Sinica"
+  institution_abbreviated: "AS"
+  start: 2027-01-06
+  seminar: "Algebraic Geometry Seminar"
+  seminar_url: "https://www.preschema.com/seminars/ag/"
+
+- title: "Degeneracy of Integral Points on Complements of Ample Divisors on Picard Number Two Varieties"
+  speaker: "Kelvin Lian"
+  category: talk
+  institution: "Institute of Mathematics, Academia Sinica"
+  institution_abbreviated: "AS"
+  start: 2027-01-08
+  location: "Taipei"
+  seminar: "Number Theory Seminar"
+  seminar_url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/pages/28?year=&online=4"
+  url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16317"
+
+- title: "Harmonic 1-forms, special Lagrangians, and $G_2$ geometry"
+  speaker: "Shih-Kai Chiu"
+  category: talk
+  institution: "Institute of Mathematics, Academia Sinica"
+  institution_abbreviated: "AS"
+  start: 2027-01-12
+  location: "Taipei"
+  seminar: "Special Colloquium"
+  url: "https://www.math.sinica.edu.tw/f59addca-1da6-47fd-9bb8-18d087da6088/posts/16319"
 
